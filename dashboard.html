@@ -12,11 +12,13 @@
          - Chat Gpt
   1. How can I use col to compress the text into the middle of the box
   2. Why is there no box that capsulates the curriculum text
+  3. Why the <li> text of the first chapter on the left and the rest is on the center
+  4. Why did the <h1> suddenly go to the left?
   */
  body {
     background-color: rgba(74, 108, 194, 0.6);
-    text-align: center;
-    font-family: cursive
+   
+    font-family: Italiana;
     margin: 0;
 }
 
@@ -38,24 +40,9 @@
     color: black !important;
 }
 
-h1, h5 {
-    text-align: left;
-    margin-left: 50px;
-}
 
-.English, .Filipino, .Math, .ICT, .PE {
- width: 240px;
-    height: 180px;
-    padding: 20px;
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    border: 1px solid #00000033;
-    background-size: cover;
-    background-position: center;
-}
+
+
  footer {
        position: relative;
        left: 0;
@@ -79,7 +66,7 @@ h1, h5 {
        font-size: 20px;
     font-weight: bold;
      font-family: "Times New Roman", serif;
-     text-align:left;
+    
 }
 
 .curriculum-box li {
@@ -91,9 +78,18 @@ h1, h5 {
 h6 {
     font-family: cloister-black;
     font-size:30px;
+    text-align:center;
 }
 p {
     font-size: 18px;
+    text-align:center;
+}
+h3 {
+  text-align:left;
+}
+
+.Welcome{
+  margin-left:163px;
 }
 </style>
 <body>
@@ -101,7 +97,7 @@ p {
     <div class="d-flex justify-content-center mt-3">
                       <nav class="navbar navbar-expand-lg">
     <div class="container-fluid text-center" id="container1">
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"  data-bs-target="#mynavbar">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="mynavbar">
@@ -133,24 +129,33 @@ p {
   </nav>
     </div>
 <br>
+<div class="Welcome">
 <h1>General Instruction of The Roman Missal</h1>
 <h5>Sem. 1, Theology Class </h5>
+</div>
+
 <br><br>
-<h6>Pax Et Bonum! Welcome to SY. 26-27, Seminarians! <h6>
+<h6>Pax Et Bonum! Welcome to SY. 26-27, Seminarians! </h6>
     <p> May God give us strenght and light to learn these topics for his glory and greatness.</p>
     <br>
 
 
-
+<div class="h3">
 <div class="container">
     <div class="row justify-content-center">
         <div class="col-md-8 col-lg-6">
 
             <div class="curriculum-box">
     <h3> CHAPTER I - The Importance and Dignity of The Eucharistic Celebration</h3>
+    <ol type="I">
+            <li>A Witness To Unchanged Faith</li>
+             <li>A Witness To Unbroken Tradition</li>
+              
+        </ol>
+
         
 <br>
-        <h3>CHAPTER II - The Structure Of The Mass And It's Elements and It's Parts
+        <h3>CHAPTER II - The Structure Of The Mass And It's Elements and It's Parts</h3>
         <ol type="I">
             <li>The General Instruction of the Mass</li>
              <li>The Different Elements of The Mass</li>
@@ -159,74 +164,43 @@ p {
 
         <br>
 
-         <h3>CHAPTER 3 - The Structure Of The Mass And It's Elements and It's Parts
+         <h3>CHAPTER 3 - The Duties and Ministers in The Mass</h3>
+        <ol type="I">
+            <li>The Duties of The Holy Orders</li>
+             <li>The Duties of the Pople of God</li>
+              <li>Particular Ministries</li>
+        </ol>
+<br>
+ <h3>CHAPTER 4 - The Different Forms of Celebrating Mass</h3>
+        <ol type="I">
+            <li>Mass with a Congregation</li>
+             <li>Mass Without a Deacon</li>
+              <li>The Duties of The Acolyte</li>
+              <li>Concelebrated Mass</li>
+        </ol>
+        <br>
+         <h3>CHAPTER 5 - The Arrangement And Furnishing Of Churches For The Celebration Of The Eucharist</h3>
+        <ol type="I">
+            <li>General Principles</li>
+             <li>Arrangement of The Sanctuary For The Sacred Synaxis</li>
+              <li>The Arrangement of The Church</li>
+        </ol>
+        <br>
+         <h3>CHAPTER 6 - The Requisites For The Celebration Of The Mass</h3>
         <ol type="I">
             <li>The General Instruction of the Mass</li>
              <li>The Different Elements of The Mass</li>
               <li>The Individual Parts of The Mass</li>
         </ol>
-
 </div>
 </div>
 </div>
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+</div>
 <br><br>
 <footer>
     <br>
-    <p>By Sean Chua, Andre Pagud, Jowinson Sy, Dylan Alip</p>
+    <p>By Brother Sean Chua | Rev. Fr. Andre Pagud | Rev. Jowinson Sy | Hon. Dylan Alip</p>
 </footer>
 </body>
 </html>
